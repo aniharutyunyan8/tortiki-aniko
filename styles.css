@@ -1,0 +1,194 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    color: #333;
+    background: linear-gradient(135deg, #fff0f6, #ffe4ec, #fff7f0);
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+    background: rgba(255, 182, 193, 0.7);
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: white;
+    color: #ff3d7f;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 10px;
+}
+
+/* HERO */
+.hero {
+    height: 85vh;
+    background: url("https://img.freepik.com/premium-photo/round-peppermint-candy-caramel-sweets-isolated-pastel-pink-background-3d-rendering_499459-747.jpg?semt=ais_hybrid&w=740") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+}
+
+.hero-box {
+    position: relative;
+    text-align: center;
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ff3d7f;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: #ff3d7f;
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 40px;
+}
+
+.feature {
+    width: 280px;
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* CATALOG */
+.catalog {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* PRICE */
+.price-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 40px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.price-card {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* FORM */
+.form {
+    max-width: 420px;
+    margin: 60px auto;
+    padding: 25px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #ff3d7f;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+/* REVIEWS */
+.reviews-list {
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.review-card {
+    background: rgba(255,255,255,0.9);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* ORDER PAGE BACKGROUND */
+.order-page {
+    background: url("https://img.freepik.com/premium-photo/round-peppermint-candy-caramel-sweets-isolated-pastel-pink-background-3d-rendering_499459-747.jpg?semt=ais_hybrid&w=740") center/cover fixed;
+}
+
+/* REVIEWS PAGE BACKGROUND */
+.reviews-page {
+    background: url("https://img.freepik.com/premium-photo/round-peppermint-candy-caramel-sweets-isolated-pastel-pink-background-3d-rendering_499459-747.jpg?semt=ais_hybrid&w=740") center/cover fixed;
+}
